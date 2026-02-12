@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="utf-8">
+    <meta name="description" content="Side-by-side Comparison Amplifies Dialect Bias in Language Models">
+    <meta name="keywords" content="Nerfies, D-NeRF, NeRF">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Side-by-side Comparison Amplifies Dialect Bias in Language Models</title>
+
+    <!-- Global site tag (gtag.js) - Google Analytics -->
+    <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-PYVRSFMDRL"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+
+    function gtag() {
+      dataLayer.push(arguments);
+    }
+
+    gtag('js', new Date());
+
+    gtag('config', 'G-PYVRSFMDRL');
+  </script> -->
+
+    <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro" rel="stylesheet">
+
+    <link rel="stylesheet" href="./static/css/bulma.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+    <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+    <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+    <link rel="stylesheet" href="./static/css/index.css">
+    <link rel="icon" href="./static/images/mario.png">
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script defer src="./static/js/fontawesome.all.min.js"></script>
+    <script src="./static/js/bulma-carousel.min.js"></script>
+    <script src="./static/js/bulma-slider.min.js"></script>
+    <script src="./static/js/index.js"></script>
+</head>
+
+<body>
+
+    <nav class="navbar" role="navigation" aria-label="main navigation">
+        <div class="navbar-brand">
+            <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </a>
+        </div>
+    </nav>
+
+
+    <section class="hero">
+        <div class="hero-body">
+            <div class="container is-max-desktop">
+                <div class="columns is-centered">
+                    <div class="column has-text-centered">
+                        <h1 class="title is-1 publication-title">Side-by-side Comparison Amplifies Dialect Bias in Language Models</h1>
+                        <div class="is-size-4 publication-authors">
+                            <span class="author-block">
+              <a href="https://www.linkedin.com/in/kritee-kondapally-41b86218b">Kritee Kondapally</a><sup>1</sup>,</span>
+                            <span class="author-block">
+              <a href="https://www.linkedin.com/in/claire-smerdon/">Claire J. Smerdon</a><sup>1</sup>,
+            </span>
+                            <span class="author-block">
+              <a href="">Pooja Chetan Patel</a><sup>1</sup>,
+            </span>
+                            <span class="author-block">
+              <a href="">Ogheneyoma Akoni</a><sup>1</sup>,
+            </span>
+                            <span class="author-block">
+              <a href="">Jevon Torres</a><sup>1</sup>,
+            </span>
+                            <span class="author-block">
+              <a href="https://jr4fs.github.io/">Jaspreet Ranjit</a><sup>1</sup>
+            </span>
+                            <span class="author-block">
+                <a href="">Matthew Finnlayson</a><sup>1</sup>
+            </span>
+                            <span class="author-block">
+              <a href="https://swabhs.com/">Swabha Swayampdipta</a><sup>1</sup>
+            </span>
+                        </div>
+                        <br>
+                        <br>
+                        <div class="is-size-5 publication-authors">
+                            <span class="author-block"><sup>1</sup>&nbsp;<img style="max-width: 215px; height: auto;" src="./static/images/engineering.png"/></span> &nbsp; &nbsp; &nbsp;
+                        </div>
+
+                        <div class="column has-text-centered">
+                            <div class="publication-links">
+                                <!-- PDF Link. -->
+                                <span class="link-block">
+                <a href=""
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                                <span>Paper</span>
+                                </a>
+                                </span>
+                                <span class="link-block">
+                <a href=""
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-github"></i>
+                  </span>
+                                <span>Code</span>
+                                </a>
+                                </span>
+                                <!-- Dataset Link. -->
+                                <!-- <span class="link-block">
+              <a href="https://huggingface.co/collections/dill-lab/oath-frames-66750459b31a31445bd1d67a"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="far fa-images"></i>
+                  </span>
+                  <span>Hugging Face</span>
+                  </a> -->
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- <section class="section">
+        <div class="container is-max-desktop"> -->
+    <!-- Abstract. -->
+    <!-- <div class="columns is-centered has-text-centered">
+                <div class="column is-four-fifths"> -->
+    <!-- <h2 class="title is-3">Snapshot of</span> <span style="font-size:30px; font-family:Garmond; color: #000000;"><b><tt>OATH-Frames</tt></b></span></h2> -->
+    <!-- <div class="content has-text-justified">
+                        Warning: This paper discusses topics of suicide and suicidal ideation, which may be distressing to some readers. The National Violent Death Reporting System (NVDRS) documents information about suicides in the United States, including free text narratives
+                        (e.g., circumstances surrounding a suicide). In a demanding public health data pipeline, annotators manually extract structured information from death investigation records following extensive guidelines developed painstakingly
+                        by experts. In this work, we facilitate data-driven insights from the NVDRS data to support the development of novel suicide interventions by investigating the value of language models (LMs) as efficient assistants to these (a)
+                        data annotators and (b) experts. We find that LM predictions match existing data annotations about 85% of the time across 50 NVDRS variables. In the cases where the LM disagrees with existing annotations, expert review reveals
+                        that LM assistants can surface annotation discrepancies 38% of the time. Finally, we introduce a human-in-the-loop algorithm to assist experts in efficiently building and refining guidelines for annotating new variables by allowing
+                        them to focus only on providing feedback for incorrect LM predictions. We apply our algorithm to a real-world case study for a new variable that characterizes victim interactions with lawyers and demonstrate that it achieves comparable
+                        annotation quality with a laborious manual approach. Our findings provide evidence that LMs can serve as effective assistants to public health researchers who handle sensitive data in high-stakes scenarios.
+
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section> -->
+
+
+    <section class="hero teaser">
+        <div class="container is-max-desktop">
+            <div class="hero-body">
+                <img src="./static/images/pitch.png" alt="pitch">
+                <figcaption> : Evaluation (top) and mitigating (bottom) covert dialect bias in language models. Top: We evaluate covert dialect bias by prompting language models to rate intent-equivalent SAE and AAVE tweet pairs on 12 traits (Likert 1–5). Using matched-guise
+                    probing, models are evaluated under two conditions: absolute prompting, where each tweet is rated independently, and contrastive prompting, where SAE and AAVE tweets are rated side-by-side. We find that bias is significantly exacerbated
+                    in the contrastive setting, and in some cases, worsens when explicit dialect labels are present. Bottom: We apply counterfactual fairness fine-tuning, training the model to assign identical trait scores to SAE/AAVE tweet pairs. We
+                    find this is effective in reducing effect sizes (e.g., bias towards AAVE) for a few traits, specifically: Determination, Sophistication, Rudeness, and Aggression. </figcaption>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section class="section" id="BibTeX">
+        <div class="container is-max-desktop content">
+            <h2 class="title">BibTeX</h2>
+            <pre><code>
+    @misc{kondapally2026dialectbias,
+      title={Side-by-side Comparison Amplifies Dialect Bias in Language}, 
+      author={Kritee Kondapally and Claire J. Smerdon and Pooja Chetan Patel and Ogheneyoma Akoni and Jevon Torres and Jaspreet Ranjit and Matthew Finnlayson and Swabha Swayamdipta},
+      year={2026},
+      eprint={},
+      archivePrefix={},
+      primaryClass={},
+      url={}, 
+    }
+</code></pre>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="columns is-centered">
+                <div class="column is-8">
+                    <div class="content">
+                        <p>
+                            This website is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+                        </p>
+                        <p>
+                            This means you are free to borrow the <a href="https://github.com/nerfies/nerfies.github.io">source code</a> of this website, we just ask that you link back to this page in the footer. Please remember to remove the analytics
+                            code included in the header of the website which you do not want on your website.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
